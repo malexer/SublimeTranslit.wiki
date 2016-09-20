@@ -1,4 +1,4 @@
-### It is something like the Punto Switcher for ubuntu sublime :)
+### It is something like the Punto Switcher (xneur) for ubuntu sublime :)
 
 English2Russian.sublime-commands
 
